@@ -1,0 +1,30 @@
+.hero span.swiper-pagination-bullet:first-child {
+    position: relative;
+  }
+
+.hero span.swiper-pagination-bullet:after {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    font-weight:bold;
+    font-size:1.5rem;
+    text-shadow:var(--text-shadow);
+  }
+  .hero .swiper-pagination-bullet-active {
+    background: var(--accent-primary) !important;
+}
+@media only screen and (min-width:641px) {
+  .hero .swiper-pagination {bottom: 15% !important;}
+  }
+  span.swiper-pagination-bullet:first-child:after {
+    content: "RESIDENTIAL";
+  }
+  .hero span.swiper-pagination-bullet:nth-child(2):after {
+    content: "COMMERCIAL";
+  }
+  .hero span.swiper-pagination-bullet:last-child:after {
+    content: "INDUSTRIAL";
+  }
+  .hero span.swiper-pagination-bullet {
+    opacity: 1;
+  }

@@ -1,0 +1,7 @@
+    .swiper-carousel-container h2 {
+        opacity: .5;
+        transition:all .25s ease-in-out;
+    }
+    .swiper-carousel-container:hover h2 {
+        opacity: 1;
+    }

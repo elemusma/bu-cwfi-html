@@ -1,0 +1,21 @@
+.sub-menu li {
+  border: transparent;
+  transition: all 0.5s ease-in-out;
+  border: 1px solid transparent;
+}
+
+.sub-menu li:hover {
+  border-color: var(--neutral-dark);
+  background-color: #f9fafb;
+}
+
+.sub-menu li:hover a {
+  color: var(--neutral-dark);
+}
+
+.sub-menu li a {
+  display: block;
+  padding: 0.5rem 1rem;
+  line-height: 1;
+  color: white;
+}

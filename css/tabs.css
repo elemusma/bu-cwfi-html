@@ -1,0 +1,65 @@
+.tabs-container .content-area:not(.activate) {
+  bottom: 0;
+  pointer-events: none;
+  opacity: 0;
+  position: absolute;
+}
+
+.tabs-container .content-area.activate {
+  position: relative;
+  opacity: 1;
+}
+
+.tabs-container .content-area {
+  transition: all 0.25s ease-in;
+}
+
+.tabs-container .tab-title {
+  background: #dcdddf;
+  color: var(--accent-primary);
+  border-radius: 0;
+  border: none;
+  padding: 30px 40px;
+  font-weight: 700;
+  position: relative;
+  margin: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.tabs-container .tab-title.activeTabButtonClassName {
+  pointer-events: none;
+  background: var(--accent-primary);
+  color: white;
+}
+
+@media only screen and (min-width: 768px) {
+  .tabs-container .tab-title:after {
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 3px;
+    background: white;
+    top: 50%;
+    right: -30%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+  }
+
+  .tabs-container .tab-title:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 3px;
+    background: white;
+    top: 50%;
+    right: 0;
+    transform: translate(50%, -50%);
+    z-index: 1;
+  }
+}
+
+.tabs-container .tab-title:last-child:after,
+.tabs-container .tab-title:last-child:before {
+  content: none;
+}

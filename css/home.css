@@ -1,0 +1,16 @@
+.clip-custom-shape {
+    background:var(--accent-primary);
+    padding:10px 15px;
+    color:white;
+    clip-path: polygon(90% 0, 100% 38%, 90% 100%, 0 100%, 0 0);
+    -webkit-clip-path: polygon(90% 0, 100% 38%, 90% 100%, 0 100%, 0 0);
+    -moz-clip-path: polygon(90% 0, 100% 38%, 90% 100%, 0 100%, 0 0);
+    -o-clip-path: polygon(90% 0, 100% 38%, 90% 100%, 0 100%, 0 0);
+    transition:all .25s ease-in-out;
+    text-shadow:2px 2px 2px rgba(0,0,0,.5);
+}
+    .clip-custom-shape:hover {
+        background:var(--accent-tertiary);
+        color:black;
+        text-shadow:2px 2px 2px rgba(255,255,255,.5);
+    }

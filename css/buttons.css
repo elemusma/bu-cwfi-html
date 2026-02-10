@@ -1,0 +1,41 @@
+.btn-main,
+button.btn-main {
+    background-color: var(--accent-tertiary);
+    border: 1px solid var(--accent-tertiary);
+    padding: 5px 15px;
+    display: inline-block;
+    border-radius: 25px;
+    font-family: var(--var-font);
+    text-transform: uppercase;
+    color: white;
+    font-style: italic;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    transition: all 0.25s ease-in-out;
+    cursor: pointer;
+}
+
+.btn-main:hover,
+button.btn-main:hover {
+    background-color: white;
+    border-color: var(--accent-primary);
+    color: var(--accent-primary) !important;
+}
+
+.btn-main.square,
+button.btn-main.square {
+    border-radius: 0px;
+}
+
+.btn-main.white,
+button.btn-main.white {
+    background-color: white;
+    border-color: var(--neutral-dark);
+    color: var(--neutral-dark) !important;
+}
+
+.btn-main.white:hover,
+button.btn-main.white:hover {
+    background-color: var(--neutral-dark) !important;
+    border-color: white;
+    color: white !important;
+}

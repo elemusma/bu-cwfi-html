@@ -1,0 +1,54 @@
+.btn-free-estimate {
+  border: 1px solid var(--accent-primary);
+  transition: all 0.25s ease-in-out;
+}
+
+.btn-free-estimate:hover {
+  background-color: white !important;
+  color: var(--accent-primary) !important;
+}
+
+.btn-free-estimate:hover svg {
+  fill: var(--accent-primary) !important;
+}
+
+ul.main-menu li.main-title .active-with-children {
+  position: relative;
+}
+
+ul.main-menu li.main-title .active-with-children:after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background-color: var(--accent-primary);
+  bottom: 0;
+  left: 0;
+}
+
+ul.main-menu li.main-title > a:hover {
+  background: var(--accent-primary);
+  color: white;
+}
+
+ul.main-menu > li > a {
+  padding: 20px 10px;
+}
+
+.sub-menu {
+  transition: height 0.3s ease-in-out;
+  height: 0;
+  opacity: 0;
+  top: 48px;
+  visibility: hidden;
+}
+
+.sub-menu.active-sub-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.menu-item-has-children:hover .sub-menu {
+  opacity: 1;
+  visibility: visible;
+}
